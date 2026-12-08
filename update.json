@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.29",
-  "apkUrl": "https://github.com/gaimac/TV-Update/releases/download/v1.0.29/TV.apk",
-  "changelog": "新增預載下一集\n\n 2026-12-04",
+  "versionCode": 30,
+  "versionName": "1.0.30",
+  "apkUrl": "https://github.com/gaimac/TV-Update/releases/download/v1.0.30/TV.apk",
+  "changelog": "修正自動換集通知到右上角\n\n 2026-12-08",
   "forceUpdate": false
 }
